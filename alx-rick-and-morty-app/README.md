@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ALX GraphQL Project – 0x02
 
-## Getting Started
+This project is part of the **ALX Frontend Specialization** and focuses on building a GraphQL-powered application. It demonstrates how to integrate GraphQL queries, mutations, and subscriptions into a Next.js + TypeScript environment.
 
-First, run the development server:
+## 🚀 Project Overview
+The goal of this project is to:
+- Understand GraphQL fundamentals
+- Implement queries and mutations using Apollo Client
+- Consume data from a GraphQL API in a Next.js application
+- Structure a scalable frontend application with TypeScript
 
-```bash
+## 📂 Project Structure
+alx-graphql-0x02/
+├── pages/ # Next.js pages (routes)
+├── components/ # Reusable UI components
+├── graphql/ # GraphQL queries & mutations
+├── styles/ # Tailwind CSS styles
+├── package.json # Dependencies & scripts
+└── README.md # Project documentation
+
+## 🛠️ Technologies Used
+- **Next.js 14** – React framework for SSR and SSG
+- **TypeScript** – Type-safe JavaScript
+- **Apollo Client** – GraphQL client for React
+- **Tailwind CSS** – Utility-first CSS framework
+- **GraphQL** – API query language
+
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Bouman10/alx-graphql-0x02.git
+   cd alx-graphql-0x02
+Install dependencies
+npm install
+Create .env.local file
+NEXT_PUBLIC_GRAPHQL_ENDPOINT=<your_graphql_api_endpoint>
+Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+App will be running at: http://localhost:3000
+📌 Features
+Fetch data with GraphQL queries
+Add and update data with mutations
+State management with Apollo Cache
+Responsive design with Tailwind CSS
+Strong typing with TypeScript
+📖 Learning Objectives
+By completing this project, you will:
+Understand how GraphQL differs from REST APIs
+Learn to integrate Apollo Client into Next.js
+Structure a GraphQL frontend with TypeScript
+Handle loading and error states effectively
+🤝 Contributing
+Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+📝 License
+This project is licensed under the MIT License.
